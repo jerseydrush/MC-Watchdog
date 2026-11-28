@@ -1,8 +1,10 @@
 # 🐕 MC Watchdog
 
+[![Last update](https://img.shields.io/badge/28/11/2026-orange.svg)](https://github.com/jerseydrush/MC-Watchdog)
+[![License](https://img.shields.io/badge/license-MIT-darkgrey.svg)](LICENSE)
+
 [🇺🇸 English](#-english-version) • [🇷🇺 Русский](#-русская-версия)
 
----
 ---
 
 ## 🇺🇸 English Version
@@ -86,7 +88,6 @@ python bot.py
 - `user_settings.json` — per-user display, notification, and timezone preferences *(created automatically)*.
 - `player_stats.json` — rolling 7-day statistics for daily peaks, player activity, and owner stream history *(created automatically)*.
 
----
 ---
 
 ## 🇷🇺 Русская версия
