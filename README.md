@@ -3,7 +3,7 @@
 [![Last update](https://img.shields.io/badge/28/11/2026-orange.svg)](https://github.com/jerseydrush/MC-Watchdog)
 [![License](https://img.shields.io/badge/license-MIT-darkgrey.svg)](LICENSE)
 
-[English](#-english) • [Русский](#-русский)
+[English](#english) • [Русский](#русский)
 
 ---
 
