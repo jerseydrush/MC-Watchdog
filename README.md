@@ -3,11 +3,11 @@
 [![Last update](https://img.shields.io/badge/28/11/2026-orange.svg)](https://github.com/jerseydrush/MC-Watchdog)
 [![License](https://img.shields.io/badge/license-MIT-darkgrey.svg)](LICENSE)
 
-[🇺🇸 English](#-english-version) • [🇷🇺 Русский](#-русская-версия)
+[English](#-english) • [Русский](#-русский)
 
 ---
 
-## 🇺🇸 English Version
+## English
 
 An asynchronous cross-platform bot built with `aiogram 3`, `discord.py`, `mcstatus`, and `aiohttp` for real-time Minecraft Java Edition server and owner stream monitoring. **MC Watchdog** works simultaneously in **Telegram** and **Discord**, tracking online players, staff activity, TikTok live streams of the server owner, daily peak statistics, and customizable hourly status summaries.
 
@@ -90,7 +90,7 @@ python bot.py
 
 ---
 
-## 🇷🇺 Русская версия
+## Русский
 
 Асинхронный кроссплатформенный бот на базе `aiogram 3`, `discord.py`, `mcstatus` и `aiohttp` для мониторинга статуса Minecraft Java Edition сервера и стримов его владельца в реальном времени. **MC Watchdog** работает одновременно в **Telegram** и **Discord**, отслеживая онлайн игроков, активность администрации, прямые эфиры владельца в TikTok, дневную статистику пикового онлайна и ежечасные сводки.
 
